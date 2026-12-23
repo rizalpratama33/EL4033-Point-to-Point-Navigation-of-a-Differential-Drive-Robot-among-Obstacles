@@ -1,0 +1,24 @@
+{
+  "timesteps": 3000000,
+  "seed": 3,
+  "out": "hasil_v2_seed3",
+  "hard": 0.5,
+  "maps": 200,
+  "n_steps": 512,
+  "batch_size": 1024,
+  "n_epochs": 10,
+  "gamma": 0.999,
+  "gae_lambda": 0.95,
+  "clip_range": 0.2,
+  "ent_coef": 0.0,
+  "n_envs": 32,
+  "learning_rate": "3e-4 linear decay to 6e-6",
+  "net_arch": [
+    128,
+    128
+  ],
+  "python": "3.12.10",
+  "torch": "2.16.0+cpu",
+  "stable_baselines3": "2.9.2",
+  "gymnasium": "1.4.0"
+}
